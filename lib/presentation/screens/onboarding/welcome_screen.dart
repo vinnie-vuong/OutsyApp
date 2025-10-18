@@ -1,6 +1,7 @@
 import 'package:flutter/material.dart';
 import '../../../core/constants/app_constants.dart';
 import 'signup_screen.dart';
+import 'signin_screen.dart';
 
 class WelcomeScreen extends StatelessWidget {
   const WelcomeScreen({super.key});
@@ -111,10 +112,10 @@ class WelcomeScreen extends StatelessWidget {
                 // Login Link
                 TextButton(
                   onPressed: () {
-                    // TODO: Navigate to login screen
-                    ScaffoldMessenger.of(context).showSnackBar(
-                      const SnackBar(
-                        content: Text('Login functionality coming soon!'),
+                    Navigator.push(
+                      context,
+                      MaterialPageRoute(
+                        builder: (context) => const SignInScreen(),
                       ),
                     );
                   },
